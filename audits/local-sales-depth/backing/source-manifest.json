@@ -1,0 +1,29 @@
+{
+  "research_id": "CC-DF-2026Q3-A13",
+  "prepared_on": "2026-11-30",
+  "source_commit": "44ec7821f8bac827de198d09b4cca66725eae055",
+  "snapshot_frozen_on": "2026-10-05",
+  "source_file": "data/report-datasets/q3-2026/sold.json",
+  "source_file_sha256": "361af8e5f525d981f447c4b19c78e57cff3cafc06d74b88fda97e52b1727c1b9",
+  "source_context_url": "https://www.kaggle.com/datasets/constructioncapital/q3-2026-housing-sales-registration-lag-and-mix",
+  "latest_transaction_date": "2026-08-28",
+  "september_records_in_edition": 0,
+  "transformation": "Extract exactly the existing Q3 district count totals and original D/S/T/F mappings. No prices, transaction identities, addresses or other quarters included. Preserve missing type keys.",
+  "denominators": "317 labels with positive all-type totals; type-specific shares use only explicitly present positive cells. 18 zero all-type labels and absent keys shown separately.",
+  "thresholds": "Illustrative descriptive flags only. Not adequacy, appraisal or lending requirements.",
+  "observational_unit": "Source district label/property-type count cell; not necessarily a current local authority and not a matched comparable.",
+  "result": {
+    "district_labels_in_export": 335,
+    "positive_all_type_district_labels": 317,
+    "zero_all_type_district_labels": 18,
+    "retained_records_reconciled": 61717,
+    "explicit_positive_flat_cells": 312,
+    "flat_cells_with_1_to_19_records": 156,
+    "flat_share_of_explicit_positive_cells_pct": "50.0",
+    "flat_key_absent_among_positive_districts": 5,
+    "district_labels_with_at_least_100_all_type_records_and_1_to_19_flat_records": 122,
+    "summary_rows": 4,
+    "sensitivity_rows": 12
+  },
+  "rights": "HMLR-derived data OGL v3.0; original commentary/chart CC BY 4.0; code MIT. Shared authorship/commercial affiliation applies."
+}

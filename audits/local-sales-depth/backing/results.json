@@ -1,0 +1,13 @@
+{
+  "district_labels_in_export": 335,
+  "positive_all_type_district_labels": 317,
+  "zero_all_type_district_labels": 18,
+  "retained_records_reconciled": 61717,
+  "explicit_positive_flat_cells": 312,
+  "flat_cells_with_1_to_19_records": 156,
+  "flat_share_of_explicit_positive_cells_pct": "50.0",
+  "flat_key_absent_among_positive_districts": 5,
+  "district_labels_with_at_least_100_all_type_records_and_1_to_19_flat_records": 122,
+  "summary_rows": 4,
+  "sensitivity_rows": 12
+}

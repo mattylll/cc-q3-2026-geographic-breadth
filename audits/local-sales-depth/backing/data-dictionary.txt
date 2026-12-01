@@ -1,0 +1,13 @@
+district_label: exact source label; not validated as a current local-authority geography.
+period: 2026-Q3 source bucket; incomplete transaction-date coverage.
+recorded_sales_all_types: explicit retained D/S/T/F record total. Zero is preserved only where explicitly exported.
+D_count/S_count/T_count/F_count: detached, semi-detached, terraced, flats/maisonettes. Blank means key absent from source mapping, not an imputed zero.
+*_field_present: whether source explicitly contains the type key.
+flat_count_band: not_present / 1_to_19 / 20_plus. A descriptive count bucket, not evidence adequacy.
+positive_all_type_district_labels: denominator317 with all-type count above0.
+explicit_positive_type_count_cells: within those317labels, count of explicit type keys with positive counts. Denominators309/314/316/312 for D/S/T/F.
+type_key_absent_among_positive_districts:317 minus explicit type cells. Missing is shown separately.
+cells_with_1_to_19_records: positive type counts below20.
+share_of_explicit_positive_cells_pct:100*flagged cells/explicit positive type cells, rounded half up to1decimal. Not a percentage of transactions.
+exclusive_count_cutoff:10,20,50; count1 through cutoff-1. Sensitivity labels are analytical choices.
+recorded_flat_maisonette_sales: explicit F count for selected example. Not suitable-comparable count.

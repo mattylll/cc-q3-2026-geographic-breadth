@@ -1,0 +1,3253 @@
+{
+  "period": "2026-Q3",
+  "snapshot_frozen_on": "2026-10-05",
+  "latest_transaction_date": "2026-08-28",
+  "source_commit": "44ec7821f8bac827de198d09b4cca66725eae055",
+  "source_file_sha256": "361af8e5f525d981f447c4b19c78e57cff3cafc06d74b88fda97e52b1727c1b9",
+  "national_retained_records": 61717,
+  "districts": [
+    {
+      "district_label": "ADUR",
+      "recorded_sales_all_types": 69,
+      "property_type_counts": {
+        "D": 10,
+        "S": 35,
+        "T": 16,
+        "F": 8
+      }
+    },
+    {
+      "district_label": "ALLERDALE",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "AMBER VALLEY",
+      "recorded_sales_all_types": 176,
+      "property_type_counts": {
+        "T": 35,
+        "S": 66,
+        "D": 68,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "ARUN",
+      "recorded_sales_all_types": 232,
+      "property_type_counts": {
+        "S": 68,
+        "D": 68,
+        "F": 45,
+        "T": 51
+      }
+    },
+    {
+      "district_label": "ASHFIELD",
+      "recorded_sales_all_types": 120,
+      "property_type_counts": {
+        "S": 49,
+        "T": 24,
+        "D": 46,
+        "F": 1
+      }
+    },
+    {
+      "district_label": "ASHFORD",
+      "recorded_sales_all_types": 141,
+      "property_type_counts": {
+        "D": 48,
+        "T": 45,
+        "S": 40,
+        "F": 8
+      }
+    },
+    {
+      "district_label": "BABERGH",
+      "recorded_sales_all_types": 138,
+      "property_type_counts": {
+        "D": 57,
+        "T": 22,
+        "S": 54,
+        "F": 5
+      }
+    },
+    {
+      "district_label": "BARKING AND DAGENHAM",
+      "recorded_sales_all_types": 86,
+      "property_type_counts": {
+        "T": 52,
+        "S": 16,
+        "F": 17,
+        "D": 1
+      }
+    },
+    {
+      "district_label": "BARNET",
+      "recorded_sales_all_types": 220,
+      "property_type_counts": {
+        "F": 90,
+        "T": 43,
+        "S": 72,
+        "D": 15
+      }
+    },
+    {
+      "district_label": "BARNSLEY",
+      "recorded_sales_all_types": 224,
+      "property_type_counts": {
+        "S": 90,
+        "T": 82,
+        "D": 45,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "BARROW-IN-FURNESS",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "BASILDON",
+      "recorded_sales_all_types": 212,
+      "property_type_counts": {
+        "F": 25,
+        "S": 64,
+        "D": 44,
+        "T": 79
+      }
+    },
+    {
+      "district_label": "BASINGSTOKE AND DEANE",
+      "recorded_sales_all_types": 217,
+      "property_type_counts": {
+        "F": 33,
+        "D": 64,
+        "T": 71,
+        "S": 49
+      }
+    },
+    {
+      "district_label": "BASSETLAW",
+      "recorded_sales_all_types": 136,
+      "property_type_counts": {
+        "S": 60,
+        "D": 52,
+        "T": 19,
+        "F": 5
+      }
+    },
+    {
+      "district_label": "BATH AND NORTH EAST SOMERSET",
+      "recorded_sales_all_types": 242,
+      "property_type_counts": {
+        "T": 75,
+        "D": 57,
+        "S": 57,
+        "F": 53
+      }
+    },
+    {
+      "district_label": "BEDFORD",
+      "recorded_sales_all_types": 189,
+      "property_type_counts": {
+        "S": 59,
+        "T": 44,
+        "D": 65,
+        "F": 21
+      }
+    },
+    {
+      "district_label": "BEXLEY",
+      "recorded_sales_all_types": 201,
+      "property_type_counts": {
+        "F": 54,
+        "T": 65,
+        "S": 68,
+        "D": 14
+      }
+    },
+    {
+      "district_label": "BIRMINGHAM",
+      "recorded_sales_all_types": 703,
+      "property_type_counts": {
+        "F": 113,
+        "D": 77,
+        "T": 270,
+        "S": 243
+      }
+    },
+    {
+      "district_label": "BLABY",
+      "recorded_sales_all_types": 119,
+      "property_type_counts": {
+        "D": 44,
+        "S": 62,
+        "T": 12,
+        "F": 1
+      }
+    },
+    {
+      "district_label": "BLACKBURN WITH DARWEN",
+      "recorded_sales_all_types": 119,
+      "property_type_counts": {
+        "T": 58,
+        "S": 34,
+        "F": 9,
+        "D": 18
+      }
+    },
+    {
+      "district_label": "BLACKPOOL",
+      "recorded_sales_all_types": 161,
+      "property_type_counts": {
+        "F": 18,
+        "T": 60,
+        "S": 70,
+        "D": 13
+      }
+    },
+    {
+      "district_label": "BLAENAU GWENT",
+      "recorded_sales_all_types": 54,
+      "property_type_counts": {
+        "S": 13,
+        "T": 33,
+        "D": 6,
+        "F": 2
+      }
+    },
+    {
+      "district_label": "BOLSOVER",
+      "recorded_sales_all_types": 92,
+      "property_type_counts": {
+        "D": 28,
+        "S": 39,
+        "T": 25
+      }
+    },
+    {
+      "district_label": "BOLTON",
+      "recorded_sales_all_types": 264,
+      "property_type_counts": {
+        "F": 23,
+        "T": 101,
+        "D": 52,
+        "S": 88
+      }
+    },
+    {
+      "district_label": "BOSTON",
+      "recorded_sales_all_types": 69,
+      "property_type_counts": {
+        "D": 38,
+        "F": 2,
+        "S": 18,
+        "T": 11
+      }
+    },
+    {
+      "district_label": "BOURNEMOUTH, CHRISTCHURCH AND POOLE",
+      "recorded_sales_all_types": 559,
+      "property_type_counts": {
+        "D": 236,
+        "F": 167,
+        "T": 63,
+        "S": 93
+      }
+    },
+    {
+      "district_label": "BRACKNELL FOREST",
+      "recorded_sales_all_types": 193,
+      "property_type_counts": {
+        "S": 43,
+        "T": 65,
+        "F": 34,
+        "D": 51
+      }
+    },
+    {
+      "district_label": "BRADFORD",
+      "recorded_sales_all_types": 480,
+      "property_type_counts": {
+        "T": 198,
+        "F": 38,
+        "S": 176,
+        "D": 68
+      }
+    },
+    {
+      "district_label": "BRAINTREE",
+      "recorded_sales_all_types": 198,
+      "property_type_counts": {
+        "D": 49,
+        "T": 58,
+        "F": 28,
+        "S": 63
+      }
+    },
+    {
+      "district_label": "BRECKLAND",
+      "recorded_sales_all_types": 184,
+      "property_type_counts": {
+        "D": 88,
+        "S": 62,
+        "T": 29,
+        "F": 5
+      }
+    },
+    {
+      "district_label": "BRENT",
+      "recorded_sales_all_types": 133,
+      "property_type_counts": {
+        "F": 66,
+        "S": 31,
+        "D": 4,
+        "T": 32
+      }
+    },
+    {
+      "district_label": "BRENTWOOD",
+      "recorded_sales_all_types": 109,
+      "property_type_counts": {
+        "F": 14,
+        "T": 23,
+        "D": 35,
+        "S": 37
+      }
+    },
+    {
+      "district_label": "BRIDGEND",
+      "recorded_sales_all_types": 171,
+      "property_type_counts": {
+        "T": 51,
+        "D": 50,
+        "S": 63,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "BRIGHTON AND HOVE",
+      "recorded_sales_all_types": 308,
+      "property_type_counts": {
+        "S": 55,
+        "T": 114,
+        "D": 27,
+        "F": 112
+      }
+    },
+    {
+      "district_label": "BROADLAND",
+      "recorded_sales_all_types": 181,
+      "property_type_counts": {
+        "S": 73,
+        "F": 8,
+        "T": 25,
+        "D": 75
+      }
+    },
+    {
+      "district_label": "BROMLEY",
+      "recorded_sales_all_types": 349,
+      "property_type_counts": {
+        "T": 93,
+        "S": 113,
+        "D": 40,
+        "F": 103
+      }
+    },
+    {
+      "district_label": "BROMSGROVE",
+      "recorded_sales_all_types": 116,
+      "property_type_counts": {
+        "D": 41,
+        "S": 44,
+        "F": 10,
+        "T": 21
+      }
+    },
+    {
+      "district_label": "BROXBOURNE",
+      "recorded_sales_all_types": 87,
+      "property_type_counts": {
+        "D": 12,
+        "T": 38,
+        "S": 21,
+        "F": 16
+      }
+    },
+    {
+      "district_label": "BROXTOWE",
+      "recorded_sales_all_types": 146,
+      "property_type_counts": {
+        "D": 52,
+        "S": 78,
+        "T": 13,
+        "F": 3
+      }
+    },
+    {
+      "district_label": "BUCKINGHAMSHIRE",
+      "recorded_sales_all_types": 590,
+      "property_type_counts": {
+        "F": 86,
+        "D": 183,
+        "T": 137,
+        "S": 184
+      }
+    },
+    {
+      "district_label": "BURNLEY",
+      "recorded_sales_all_types": 110,
+      "property_type_counts": {
+        "S": 27,
+        "D": 20,
+        "T": 60,
+        "F": 3
+      }
+    },
+    {
+      "district_label": "BURY",
+      "recorded_sales_all_types": 193,
+      "property_type_counts": {
+        "S": 72,
+        "T": 65,
+        "D": 40,
+        "F": 16
+      }
+    },
+    {
+      "district_label": "CAERPHILLY",
+      "recorded_sales_all_types": 171,
+      "property_type_counts": {
+        "S": 72,
+        "T": 74,
+        "D": 23,
+        "F": 2
+      }
+    },
+    {
+      "district_label": "CALDERDALE",
+      "recorded_sales_all_types": 243,
+      "property_type_counts": {
+        "S": 62,
+        "D": 34,
+        "T": 127,
+        "F": 20
+      }
+    },
+    {
+      "district_label": "CAMBRIDGE",
+      "recorded_sales_all_types": 120,
+      "property_type_counts": {
+        "F": 32,
+        "D": 12,
+        "T": 52,
+        "S": 24
+      }
+    },
+    {
+      "district_label": "CAMDEN",
+      "recorded_sales_all_types": 121,
+      "property_type_counts": {
+        "S": 2,
+        "F": 111,
+        "T": 7,
+        "D": 1
+      }
+    },
+    {
+      "district_label": "CANNOCK CHASE",
+      "recorded_sales_all_types": 109,
+      "property_type_counts": {
+        "S": 58,
+        "T": 18,
+        "D": 28,
+        "F": 5
+      }
+    },
+    {
+      "district_label": "CANTERBURY",
+      "recorded_sales_all_types": 181,
+      "property_type_counts": {
+        "S": 62,
+        "T": 46,
+        "D": 50,
+        "F": 23
+      }
+    },
+    {
+      "district_label": "CARDIFF",
+      "recorded_sales_all_types": 347,
+      "property_type_counts": {
+        "F": 67,
+        "S": 95,
+        "T": 148,
+        "D": 37
+      }
+    },
+    {
+      "district_label": "CARLISLE",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "CARMARTHENSHIRE",
+      "recorded_sales_all_types": 190,
+      "property_type_counts": {
+        "D": 63,
+        "S": 71,
+        "T": 54,
+        "F": 2
+      }
+    },
+    {
+      "district_label": "CASTLE POINT",
+      "recorded_sales_all_types": 118,
+      "property_type_counts": {
+        "S": 38,
+        "F": 9,
+        "T": 17,
+        "D": 54
+      }
+    },
+    {
+      "district_label": "CENTRAL BEDFORDSHIRE",
+      "recorded_sales_all_types": 359,
+      "property_type_counts": {
+        "D": 84,
+        "S": 117,
+        "T": 118,
+        "F": 40
+      }
+    },
+    {
+      "district_label": "CEREDIGION",
+      "recorded_sales_all_types": 75,
+      "property_type_counts": {
+        "S": 22,
+        "D": 36,
+        "T": 16,
+        "F": 1
+      }
+    },
+    {
+      "district_label": "CHARNWOOD",
+      "recorded_sales_all_types": 246,
+      "property_type_counts": {
+        "S": 87,
+        "T": 55,
+        "D": 87,
+        "F": 17
+      }
+    },
+    {
+      "district_label": "CHELMSFORD",
+      "recorded_sales_all_types": 219,
+      "property_type_counts": {
+        "T": 38,
+        "S": 63,
+        "D": 67,
+        "F": 51
+      }
+    },
+    {
+      "district_label": "CHELTENHAM",
+      "recorded_sales_all_types": 170,
+      "property_type_counts": {
+        "S": 62,
+        "F": 31,
+        "D": 26,
+        "T": 51
+      }
+    },
+    {
+      "district_label": "CHERWELL",
+      "recorded_sales_all_types": 190,
+      "property_type_counts": {
+        "D": 61,
+        "S": 58,
+        "T": 56,
+        "F": 15
+      }
+    },
+    {
+      "district_label": "CHESHIRE EAST",
+      "recorded_sales_all_types": 572,
+      "property_type_counts": {
+        "D": 199,
+        "T": 124,
+        "S": 195,
+        "F": 54
+      }
+    },
+    {
+      "district_label": "CHESHIRE WEST AND CHESTER",
+      "recorded_sales_all_types": 434,
+      "property_type_counts": {
+        "S": 165,
+        "D": 132,
+        "F": 39,
+        "T": 98
+      }
+    },
+    {
+      "district_label": "CHESTERFIELD",
+      "recorded_sales_all_types": 114,
+      "property_type_counts": {
+        "T": 29,
+        "S": 41,
+        "D": 37,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "CHICHESTER",
+      "recorded_sales_all_types": 148,
+      "property_type_counts": {
+        "T": 42,
+        "S": 37,
+        "D": 55,
+        "F": 14
+      }
+    },
+    {
+      "district_label": "CHORLEY",
+      "recorded_sales_all_types": 124,
+      "property_type_counts": {
+        "T": 40,
+        "S": 34,
+        "D": 43,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "CITY OF BRISTOL",
+      "recorded_sales_all_types": 540,
+      "property_type_counts": {
+        "T": 248,
+        "S": 123,
+        "F": 147,
+        "D": 22
+      }
+    },
+    {
+      "district_label": "CITY OF DERBY",
+      "recorded_sales_all_types": 283,
+      "property_type_counts": {
+        "T": 75,
+        "D": 78,
+        "S": 117,
+        "F": 13
+      }
+    },
+    {
+      "district_label": "CITY OF KINGSTON UPON HULL",
+      "recorded_sales_all_types": 272,
+      "property_type_counts": {
+        "S": 87,
+        "T": 155,
+        "D": 22,
+        "F": 8
+      }
+    },
+    {
+      "district_label": "CITY OF LONDON",
+      "recorded_sales_all_types": 9,
+      "property_type_counts": {
+        "F": 9
+      }
+    },
+    {
+      "district_label": "CITY OF NOTTINGHAM",
+      "recorded_sales_all_types": 247,
+      "property_type_counts": {
+        "T": 73,
+        "S": 108,
+        "D": 36,
+        "F": 30
+      }
+    },
+    {
+      "district_label": "CITY OF PETERBOROUGH",
+      "recorded_sales_all_types": 169,
+      "property_type_counts": {
+        "T": 57,
+        "S": 53,
+        "F": 10,
+        "D": 49
+      }
+    },
+    {
+      "district_label": "CITY OF PLYMOUTH",
+      "recorded_sales_all_types": 344,
+      "property_type_counts": {
+        "F": 38,
+        "S": 119,
+        "T": 156,
+        "D": 31
+      }
+    },
+    {
+      "district_label": "CITY OF WESTMINSTER",
+      "recorded_sales_all_types": 142,
+      "property_type_counts": {
+        "F": 127,
+        "T": 14,
+        "D": 1
+      }
+    },
+    {
+      "district_label": "COLCHESTER",
+      "recorded_sales_all_types": 224,
+      "property_type_counts": {
+        "F": 44,
+        "S": 63,
+        "D": 72,
+        "T": 45
+      }
+    },
+    {
+      "district_label": "CONWY",
+      "recorded_sales_all_types": 154,
+      "property_type_counts": {
+        "T": 19,
+        "D": 69,
+        "F": 22,
+        "S": 44
+      }
+    },
+    {
+      "district_label": "COPELAND",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "CORNWALL",
+      "recorded_sales_all_types": 704,
+      "property_type_counts": {
+        "D": 264,
+        "T": 200,
+        "S": 166,
+        "F": 74
+      }
+    },
+    {
+      "district_label": "COTSWOLD",
+      "recorded_sales_all_types": 116,
+      "property_type_counts": {
+        "D": 34,
+        "S": 34,
+        "T": 36,
+        "F": 12
+      }
+    },
+    {
+      "district_label": "COUNTY DURHAM",
+      "recorded_sales_all_types": 591,
+      "property_type_counts": {
+        "S": 216,
+        "T": 207,
+        "D": 145,
+        "F": 23
+      }
+    },
+    {
+      "district_label": "COVENTRY",
+      "recorded_sales_all_types": 258,
+      "property_type_counts": {
+        "S": 73,
+        "T": 141,
+        "F": 22,
+        "D": 22
+      }
+    },
+    {
+      "district_label": "CRAVEN",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "CRAWLEY",
+      "recorded_sales_all_types": 95,
+      "property_type_counts": {
+        "T": 41,
+        "D": 18,
+        "S": 16,
+        "F": 20
+      }
+    },
+    {
+      "district_label": "CROYDON",
+      "recorded_sales_all_types": 271,
+      "property_type_counts": {
+        "T": 90,
+        "F": 90,
+        "D": 36,
+        "S": 55
+      }
+    },
+    {
+      "district_label": "CUMBERLAND",
+      "recorded_sales_all_types": 372,
+      "property_type_counts": {
+        "D": 90,
+        "S": 117,
+        "T": 138,
+        "F": 27
+      }
+    },
+    {
+      "district_label": "DACORUM",
+      "recorded_sales_all_types": 162,
+      "property_type_counts": {
+        "F": 32,
+        "D": 30,
+        "T": 60,
+        "S": 40
+      }
+    },
+    {
+      "district_label": "DARLINGTON",
+      "recorded_sales_all_types": 140,
+      "property_type_counts": {
+        "S": 63,
+        "T": 40,
+        "D": 30,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "DARTFORD",
+      "recorded_sales_all_types": 101,
+      "property_type_counts": {
+        "S": 29,
+        "T": 37,
+        "F": 22,
+        "D": 13
+      }
+    },
+    {
+      "district_label": "DENBIGHSHIRE",
+      "recorded_sales_all_types": 134,
+      "property_type_counts": {
+        "S": 47,
+        "T": 11,
+        "D": 70,
+        "F": 6
+      }
+    },
+    {
+      "district_label": "DERBYSHIRE DALES",
+      "recorded_sales_all_types": 86,
+      "property_type_counts": {
+        "S": 30,
+        "D": 33,
+        "T": 20,
+        "F": 3
+      }
+    },
+    {
+      "district_label": "DONCASTER",
+      "recorded_sales_all_types": 304,
+      "property_type_counts": {
+        "T": 52,
+        "D": 92,
+        "S": 151,
+        "F": 9
+      }
+    },
+    {
+      "district_label": "DORSET",
+      "recorded_sales_all_types": 599,
+      "property_type_counts": {
+        "F": 78,
+        "T": 175,
+        "S": 112,
+        "D": 234
+      }
+    },
+    {
+      "district_label": "DOVER",
+      "recorded_sales_all_types": 152,
+      "property_type_counts": {
+        "T": 47,
+        "S": 56,
+        "D": 28,
+        "F": 21
+      }
+    },
+    {
+      "district_label": "DUDLEY",
+      "recorded_sales_all_types": 283,
+      "property_type_counts": {
+        "T": 70,
+        "S": 142,
+        "D": 58,
+        "F": 13
+      }
+    },
+    {
+      "district_label": "EALING",
+      "recorded_sales_all_types": 171,
+      "property_type_counts": {
+        "F": 68,
+        "T": 55,
+        "S": 47,
+        "D": 1
+      }
+    },
+    {
+      "district_label": "EAST CAMBRIDGESHIRE",
+      "recorded_sales_all_types": 105,
+      "property_type_counts": {
+        "S": 35,
+        "D": 48,
+        "T": 20,
+        "F": 2
+      }
+    },
+    {
+      "district_label": "EAST DEVON",
+      "recorded_sales_all_types": 199,
+      "property_type_counts": {
+        "S": 52,
+        "D": 79,
+        "F": 19,
+        "T": 49
+      }
+    },
+    {
+      "district_label": "EAST HAMPSHIRE",
+      "recorded_sales_all_types": 184,
+      "property_type_counts": {
+        "S": 39,
+        "D": 75,
+        "T": 46,
+        "F": 24
+      }
+    },
+    {
+      "district_label": "EAST HERTFORDSHIRE",
+      "recorded_sales_all_types": 195,
+      "property_type_counts": {
+        "D": 39,
+        "T": 61,
+        "S": 59,
+        "F": 36
+      }
+    },
+    {
+      "district_label": "EAST LINDSEY",
+      "recorded_sales_all_types": 186,
+      "property_type_counts": {
+        "D": 105,
+        "F": 7,
+        "T": 26,
+        "S": 48
+      }
+    },
+    {
+      "district_label": "EAST RIDING OF YORKSHIRE",
+      "recorded_sales_all_types": 552,
+      "property_type_counts": {
+        "T": 137,
+        "S": 199,
+        "F": 27,
+        "D": 189
+      }
+    },
+    {
+      "district_label": "EAST STAFFORDSHIRE",
+      "recorded_sales_all_types": 148,
+      "property_type_counts": {
+        "D": 57,
+        "S": 47,
+        "F": 4,
+        "T": 40
+      }
+    },
+    {
+      "district_label": "EAST SUFFOLK",
+      "recorded_sales_all_types": 343,
+      "property_type_counts": {
+        "T": 103,
+        "D": 127,
+        "S": 93,
+        "F": 20
+      }
+    },
+    {
+      "district_label": "EASTBOURNE",
+      "recorded_sales_all_types": 130,
+      "property_type_counts": {
+        "S": 21,
+        "T": 47,
+        "D": 17,
+        "F": 45
+      }
+    },
+    {
+      "district_label": "EASTLEIGH",
+      "recorded_sales_all_types": 201,
+      "property_type_counts": {
+        "S": 61,
+        "T": 54,
+        "F": 29,
+        "D": 57
+      }
+    },
+    {
+      "district_label": "EDEN",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "ELMBRIDGE",
+      "recorded_sales_all_types": 154,
+      "property_type_counts": {
+        "S": 35,
+        "D": 42,
+        "F": 38,
+        "T": 39
+      }
+    },
+    {
+      "district_label": "ENFIELD",
+      "recorded_sales_all_types": 157,
+      "property_type_counts": {
+        "F": 43,
+        "T": 69,
+        "S": 34,
+        "D": 11
+      }
+    },
+    {
+      "district_label": "EPPING FOREST",
+      "recorded_sales_all_types": 136,
+      "property_type_counts": {
+        "F": 34,
+        "D": 26,
+        "T": 36,
+        "S": 40
+      }
+    },
+    {
+      "district_label": "EPSOM AND EWELL",
+      "recorded_sales_all_types": 94,
+      "property_type_counts": {
+        "T": 15,
+        "S": 33,
+        "F": 30,
+        "D": 16
+      }
+    },
+    {
+      "district_label": "EREWASH",
+      "recorded_sales_all_types": 167,
+      "property_type_counts": {
+        "D": 61,
+        "T": 34,
+        "S": 66,
+        "F": 6
+      }
+    },
+    {
+      "district_label": "EXETER",
+      "recorded_sales_all_types": 121,
+      "property_type_counts": {
+        "S": 24,
+        "T": 55,
+        "F": 19,
+        "D": 23
+      }
+    },
+    {
+      "district_label": "FAREHAM",
+      "recorded_sales_all_types": 159,
+      "property_type_counts": {
+        "T": 37,
+        "D": 46,
+        "S": 58,
+        "F": 18
+      }
+    },
+    {
+      "district_label": "FENLAND",
+      "recorded_sales_all_types": 147,
+      "property_type_counts": {
+        "D": 78,
+        "T": 22,
+        "S": 41,
+        "F": 6
+      }
+    },
+    {
+      "district_label": "FLINTSHIRE",
+      "recorded_sales_all_types": 149,
+      "property_type_counts": {
+        "S": 57,
+        "D": 53,
+        "T": 35,
+        "F": 4
+      }
+    },
+    {
+      "district_label": "FOLKESTONE AND HYTHE",
+      "recorded_sales_all_types": 130,
+      "property_type_counts": {
+        "T": 44,
+        "D": 35,
+        "F": 22,
+        "S": 29
+      }
+    },
+    {
+      "district_label": "FOREST OF DEAN",
+      "recorded_sales_all_types": 74,
+      "property_type_counts": {
+        "D": 30,
+        "S": 24,
+        "T": 17,
+        "F": 3
+      }
+    },
+    {
+      "district_label": "FYLDE",
+      "recorded_sales_all_types": 103,
+      "property_type_counts": {
+        "D": 39,
+        "S": 30,
+        "F": 17,
+        "T": 17
+      }
+    },
+    {
+      "district_label": "GATESHEAD",
+      "recorded_sales_all_types": 190,
+      "property_type_counts": {
+        "D": 25,
+        "T": 73,
+        "F": 28,
+        "S": 64
+      }
+    },
+    {
+      "district_label": "GEDLING",
+      "recorded_sales_all_types": 120,
+      "property_type_counts": {
+        "S": 49,
+        "D": 41,
+        "T": 23,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "GLOUCESTER",
+      "recorded_sales_all_types": 141,
+      "property_type_counts": {
+        "S": 48,
+        "T": 47,
+        "D": 26,
+        "F": 20
+      }
+    },
+    {
+      "district_label": "GOSPORT",
+      "recorded_sales_all_types": 92,
+      "property_type_counts": {
+        "F": 19,
+        "T": 43,
+        "D": 11,
+        "S": 19
+      }
+    },
+    {
+      "district_label": "GRAVESHAM",
+      "recorded_sales_all_types": 92,
+      "property_type_counts": {
+        "S": 20,
+        "T": 43,
+        "D": 18,
+        "F": 11
+      }
+    },
+    {
+      "district_label": "GREAT YARMOUTH",
+      "recorded_sales_all_types": 121,
+      "property_type_counts": {
+        "T": 46,
+        "D": 39,
+        "S": 34,
+        "F": 2
+      }
+    },
+    {
+      "district_label": "GREENWICH",
+      "recorded_sales_all_types": 203,
+      "property_type_counts": {
+        "T": 82,
+        "S": 27,
+        "F": 89,
+        "D": 5
+      }
+    },
+    {
+      "district_label": "GUILDFORD",
+      "recorded_sales_all_types": 180,
+      "property_type_counts": {
+        "D": 51,
+        "S": 63,
+        "T": 37,
+        "F": 29
+      }
+    },
+    {
+      "district_label": "GWYNEDD",
+      "recorded_sales_all_types": 138,
+      "property_type_counts": {
+        "T": 54,
+        "D": 50,
+        "S": 28,
+        "F": 6
+      }
+    },
+    {
+      "district_label": "HACKNEY",
+      "recorded_sales_all_types": 168,
+      "property_type_counts": {
+        "F": 140,
+        "T": 24,
+        "S": 4
+      }
+    },
+    {
+      "district_label": "HALTON",
+      "recorded_sales_all_types": 114,
+      "property_type_counts": {
+        "T": 31,
+        "S": 52,
+        "D": 29,
+        "F": 2
+      }
+    },
+    {
+      "district_label": "HAMBLETON",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "HAMMERSMITH AND FULHAM",
+      "recorded_sales_all_types": 144,
+      "property_type_counts": {
+        "T": 35,
+        "F": 108,
+        "S": 1
+      }
+    },
+    {
+      "district_label": "HARBOROUGH",
+      "recorded_sales_all_types": 114,
+      "property_type_counts": {
+        "D": 61,
+        "T": 24,
+        "S": 23,
+        "F": 6
+      }
+    },
+    {
+      "district_label": "HARINGEY",
+      "recorded_sales_all_types": 154,
+      "property_type_counts": {
+        "F": 80,
+        "T": 63,
+        "S": 11
+      }
+    },
+    {
+      "district_label": "HARLOW",
+      "recorded_sales_all_types": 83,
+      "property_type_counts": {
+        "D": 5,
+        "F": 17,
+        "T": 48,
+        "S": 13
+      }
+    },
+    {
+      "district_label": "HARROGATE",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "HARROW",
+      "recorded_sales_all_types": 119,
+      "property_type_counts": {
+        "T": 17,
+        "F": 40,
+        "S": 55,
+        "D": 7
+      }
+    },
+    {
+      "district_label": "HART",
+      "recorded_sales_all_types": 108,
+      "property_type_counts": {
+        "T": 20,
+        "D": 35,
+        "S": 32,
+        "F": 21
+      }
+    },
+    {
+      "district_label": "HARTLEPOOL",
+      "recorded_sales_all_types": 116,
+      "property_type_counts": {
+        "T": 39,
+        "D": 41,
+        "S": 32,
+        "F": 4
+      }
+    },
+    {
+      "district_label": "HASTINGS",
+      "recorded_sales_all_types": 102,
+      "property_type_counts": {
+        "T": 33,
+        "S": 22,
+        "D": 18,
+        "F": 29
+      }
+    },
+    {
+      "district_label": "HAVANT",
+      "recorded_sales_all_types": 190,
+      "property_type_counts": {
+        "T": 57,
+        "S": 52,
+        "F": 19,
+        "D": 62
+      }
+    },
+    {
+      "district_label": "HAVERING",
+      "recorded_sales_all_types": 240,
+      "property_type_counts": {
+        "D": 24,
+        "T": 72,
+        "S": 112,
+        "F": 32
+      }
+    },
+    {
+      "district_label": "HEREFORDSHIRE",
+      "recorded_sales_all_types": 225,
+      "property_type_counts": {
+        "S": 63,
+        "T": 56,
+        "D": 92,
+        "F": 14
+      }
+    },
+    {
+      "district_label": "HERTSMERE",
+      "recorded_sales_all_types": 110,
+      "property_type_counts": {
+        "D": 22,
+        "T": 37,
+        "S": 30,
+        "F": 21
+      }
+    },
+    {
+      "district_label": "HIGH PEAK",
+      "recorded_sales_all_types": 146,
+      "property_type_counts": {
+        "S": 47,
+        "T": 51,
+        "D": 37,
+        "F": 11
+      }
+    },
+    {
+      "district_label": "HILLINGDON",
+      "recorded_sales_all_types": 177,
+      "property_type_counts": {
+        "F": 37,
+        "D": 34,
+        "T": 49,
+        "S": 57
+      }
+    },
+    {
+      "district_label": "HINCKLEY AND BOSWORTH",
+      "recorded_sales_all_types": 153,
+      "property_type_counts": {
+        "D": 51,
+        "S": 73,
+        "T": 24,
+        "F": 5
+      }
+    },
+    {
+      "district_label": "HORSHAM",
+      "recorded_sales_all_types": 208,
+      "property_type_counts": {
+        "S": 52,
+        "T": 45,
+        "D": 67,
+        "F": 44
+      }
+    },
+    {
+      "district_label": "HOUNSLOW",
+      "recorded_sales_all_types": 141,
+      "property_type_counts": {
+        "F": 57,
+        "S": 41,
+        "T": 40,
+        "D": 3
+      }
+    },
+    {
+      "district_label": "HUNTINGDONSHIRE",
+      "recorded_sales_all_types": 231,
+      "property_type_counts": {
+        "T": 54,
+        "D": 91,
+        "S": 67,
+        "F": 19
+      }
+    },
+    {
+      "district_label": "HYNDBURN",
+      "recorded_sales_all_types": 82,
+      "property_type_counts": {
+        "T": 51,
+        "S": 22,
+        "D": 9
+      }
+    },
+    {
+      "district_label": "IPSWICH",
+      "recorded_sales_all_types": 157,
+      "property_type_counts": {
+        "F": 17,
+        "S": 80,
+        "T": 44,
+        "D": 16
+      }
+    },
+    {
+      "district_label": "ISLE OF ANGLESEY",
+      "recorded_sales_all_types": 66,
+      "property_type_counts": {
+        "T": 20,
+        "D": 34,
+        "S": 12
+      }
+    },
+    {
+      "district_label": "ISLE OF WIGHT",
+      "recorded_sales_all_types": 221,
+      "property_type_counts": {
+        "D": 68,
+        "S": 70,
+        "T": 39,
+        "F": 44
+      }
+    },
+    {
+      "district_label": "ISLES OF SCILLY",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "ISLINGTON",
+      "recorded_sales_all_types": 136,
+      "property_type_counts": {
+        "F": 117,
+        "S": 3,
+        "T": 15,
+        "D": 1
+      }
+    },
+    {
+      "district_label": "KENSINGTON AND CHELSEA",
+      "recorded_sales_all_types": 86,
+      "property_type_counts": {
+        "T": 14,
+        "F": 72
+      }
+    },
+    {
+      "district_label": "KING'S LYNN AND WEST NORFOLK",
+      "recorded_sales_all_types": 199,
+      "property_type_counts": {
+        "S": 58,
+        "T": 41,
+        "D": 91,
+        "F": 9
+      }
+    },
+    {
+      "district_label": "KINGSTON UPON THAMES",
+      "recorded_sales_all_types": 162,
+      "property_type_counts": {
+        "S": 46,
+        "F": 61,
+        "D": 10,
+        "T": 45
+      }
+    },
+    {
+      "district_label": "KIRKLEES",
+      "recorded_sales_all_types": 402,
+      "property_type_counts": {
+        "D": 87,
+        "T": 175,
+        "S": 124,
+        "F": 16
+      }
+    },
+    {
+      "district_label": "KNOWSLEY",
+      "recorded_sales_all_types": 121,
+      "property_type_counts": {
+        "S": 47,
+        "F": 11,
+        "T": 38,
+        "D": 25
+      }
+    },
+    {
+      "district_label": "LAMBETH",
+      "recorded_sales_all_types": 310,
+      "property_type_counts": {
+        "F": 226,
+        "T": 64,
+        "S": 20
+      }
+    },
+    {
+      "district_label": "LANCASTER",
+      "recorded_sales_all_types": 174,
+      "property_type_counts": {
+        "F": 20,
+        "T": 57,
+        "S": 70,
+        "D": 27
+      }
+    },
+    {
+      "district_label": "LEEDS",
+      "recorded_sales_all_types": 789,
+      "property_type_counts": {
+        "T": 253,
+        "S": 311,
+        "D": 135,
+        "F": 90
+      }
+    },
+    {
+      "district_label": "LEICESTER",
+      "recorded_sales_all_types": 190,
+      "property_type_counts": {
+        "T": 68,
+        "D": 27,
+        "S": 75,
+        "F": 20
+      }
+    },
+    {
+      "district_label": "LEWES",
+      "recorded_sales_all_types": 138,
+      "property_type_counts": {
+        "D": 46,
+        "T": 33,
+        "S": 39,
+        "F": 20
+      }
+    },
+    {
+      "district_label": "LEWISHAM",
+      "recorded_sales_all_types": 218,
+      "property_type_counts": {
+        "D": 3,
+        "T": 81,
+        "S": 19,
+        "F": 115
+      }
+    },
+    {
+      "district_label": "LICHFIELD",
+      "recorded_sales_all_types": 125,
+      "property_type_counts": {
+        "S": 43,
+        "D": 50,
+        "T": 19,
+        "F": 13
+      }
+    },
+    {
+      "district_label": "LINCOLN",
+      "recorded_sales_all_types": 115,
+      "property_type_counts": {
+        "F": 6,
+        "S": 35,
+        "T": 40,
+        "D": 34
+      }
+    },
+    {
+      "district_label": "LIVERPOOL",
+      "recorded_sales_all_types": 356,
+      "property_type_counts": {
+        "T": 166,
+        "S": 96,
+        "F": 69,
+        "D": 25
+      }
+    },
+    {
+      "district_label": "LUTON",
+      "recorded_sales_all_types": 120,
+      "property_type_counts": {
+        "S": 46,
+        "D": 25,
+        "T": 32,
+        "F": 17
+      }
+    },
+    {
+      "district_label": "MAIDSTONE",
+      "recorded_sales_all_types": 211,
+      "property_type_counts": {
+        "D": 58,
+        "T": 55,
+        "S": 66,
+        "F": 32
+      }
+    },
+    {
+      "district_label": "MALDON",
+      "recorded_sales_all_types": 79,
+      "property_type_counts": {
+        "F": 7,
+        "T": 18,
+        "S": 20,
+        "D": 34
+      }
+    },
+    {
+      "district_label": "MALVERN HILLS",
+      "recorded_sales_all_types": 97,
+      "property_type_counts": {
+        "S": 30,
+        "T": 16,
+        "D": 47,
+        "F": 4
+      }
+    },
+    {
+      "district_label": "MANCHESTER",
+      "recorded_sales_all_types": 371,
+      "property_type_counts": {
+        "F": 123,
+        "D": 15,
+        "T": 121,
+        "S": 112
+      }
+    },
+    {
+      "district_label": "MANSFIELD",
+      "recorded_sales_all_types": 97,
+      "property_type_counts": {
+        "D": 44,
+        "S": 30,
+        "T": 16,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "MEDWAY",
+      "recorded_sales_all_types": 289,
+      "property_type_counts": {
+        "T": 124,
+        "S": 115,
+        "F": 20,
+        "D": 30
+      }
+    },
+    {
+      "district_label": "MELTON",
+      "recorded_sales_all_types": 81,
+      "property_type_counts": {
+        "D": 33,
+        "T": 17,
+        "S": 30,
+        "F": 1
+      }
+    },
+    {
+      "district_label": "MENDIP",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "MERTHYR TYDFIL",
+      "recorded_sales_all_types": 38,
+      "property_type_counts": {
+        "S": 11,
+        "T": 23,
+        "D": 4
+      }
+    },
+    {
+      "district_label": "MERTON",
+      "recorded_sales_all_types": 178,
+      "property_type_counts": {
+        "D": 7,
+        "T": 88,
+        "F": 67,
+        "S": 16
+      }
+    },
+    {
+      "district_label": "MID DEVON",
+      "recorded_sales_all_types": 99,
+      "property_type_counts": {
+        "S": 29,
+        "D": 36,
+        "T": 28,
+        "F": 6
+      }
+    },
+    {
+      "district_label": "MID SUFFOLK",
+      "recorded_sales_all_types": 146,
+      "property_type_counts": {
+        "D": 73,
+        "S": 36,
+        "T": 28,
+        "F": 9
+      }
+    },
+    {
+      "district_label": "MID SUSSEX",
+      "recorded_sales_all_types": 206,
+      "property_type_counts": {
+        "T": 31,
+        "S": 74,
+        "D": 62,
+        "F": 39
+      }
+    },
+    {
+      "district_label": "MIDDLESBROUGH",
+      "recorded_sales_all_types": 115,
+      "property_type_counts": {
+        "S": 59,
+        "T": 31,
+        "D": 22,
+        "F": 3
+      }
+    },
+    {
+      "district_label": "MILTON KEYNES",
+      "recorded_sales_all_types": 332,
+      "property_type_counts": {
+        "S": 95,
+        "D": 102,
+        "T": 93,
+        "F": 42
+      }
+    },
+    {
+      "district_label": "MOLE VALLEY",
+      "recorded_sales_all_types": 94,
+      "property_type_counts": {
+        "S": 26,
+        "D": 34,
+        "F": 15,
+        "T": 19
+      }
+    },
+    {
+      "district_label": "MONMOUTHSHIRE",
+      "recorded_sales_all_types": 107,
+      "property_type_counts": {
+        "S": 39,
+        "F": 8,
+        "D": 36,
+        "T": 24
+      }
+    },
+    {
+      "district_label": "NEATH PORT TALBOT",
+      "recorded_sales_all_types": 108,
+      "property_type_counts": {
+        "D": 30,
+        "T": 33,
+        "S": 42,
+        "F": 3
+      }
+    },
+    {
+      "district_label": "NEW FOREST",
+      "recorded_sales_all_types": 241,
+      "property_type_counts": {
+        "D": 102,
+        "T": 51,
+        "F": 39,
+        "S": 49
+      }
+    },
+    {
+      "district_label": "NEWARK AND SHERWOOD",
+      "recorded_sales_all_types": 152,
+      "property_type_counts": {
+        "T": 27,
+        "S": 54,
+        "D": 63,
+        "F": 8
+      }
+    },
+    {
+      "district_label": "NEWCASTLE UPON TYNE",
+      "recorded_sales_all_types": 253,
+      "property_type_counts": {
+        "S": 86,
+        "F": 51,
+        "T": 80,
+        "D": 36
+      }
+    },
+    {
+      "district_label": "NEWCASTLE-UNDER-LYME",
+      "recorded_sales_all_types": 146,
+      "property_type_counts": {
+        "T": 32,
+        "S": 67,
+        "D": 45,
+        "F": 2
+      }
+    },
+    {
+      "district_label": "NEWHAM",
+      "recorded_sales_all_types": 117,
+      "property_type_counts": {
+        "T": 49,
+        "F": 64,
+        "S": 4
+      }
+    },
+    {
+      "district_label": "NEWPORT",
+      "recorded_sales_all_types": 131,
+      "property_type_counts": {
+        "S": 40,
+        "F": 13,
+        "D": 30,
+        "T": 48
+      }
+    },
+    {
+      "district_label": "NORTH DEVON",
+      "recorded_sales_all_types": 120,
+      "property_type_counts": {
+        "T": 31,
+        "F": 6,
+        "D": 50,
+        "S": 33
+      }
+    },
+    {
+      "district_label": "NORTH EAST DERBYSHIRE",
+      "recorded_sales_all_types": 106,
+      "property_type_counts": {
+        "D": 49,
+        "S": 37,
+        "T": 18,
+        "F": 2
+      }
+    },
+    {
+      "district_label": "NORTH EAST LINCOLNSHIRE",
+      "recorded_sales_all_types": 196,
+      "property_type_counts": {
+        "S": 72,
+        "T": 63,
+        "D": 57,
+        "F": 4
+      }
+    },
+    {
+      "district_label": "NORTH HERTFORDSHIRE",
+      "recorded_sales_all_types": 164,
+      "property_type_counts": {
+        "T": 51,
+        "S": 44,
+        "D": 31,
+        "F": 38
+      }
+    },
+    {
+      "district_label": "NORTH KESTEVEN",
+      "recorded_sales_all_types": 161,
+      "property_type_counts": {
+        "D": 96,
+        "T": 21,
+        "S": 42,
+        "F": 2
+      }
+    },
+    {
+      "district_label": "NORTH LINCOLNSHIRE",
+      "recorded_sales_all_types": 208,
+      "property_type_counts": {
+        "S": 100,
+        "D": 76,
+        "T": 29,
+        "F": 3
+      }
+    },
+    {
+      "district_label": "NORTH NORFOLK",
+      "recorded_sales_all_types": 148,
+      "property_type_counts": {
+        "D": 78,
+        "T": 30,
+        "S": 35,
+        "F": 5
+      }
+    },
+    {
+      "district_label": "NORTH NORTHAMPTONSHIRE",
+      "recorded_sales_all_types": 405,
+      "property_type_counts": {
+        "S": 157,
+        "F": 24,
+        "D": 125,
+        "T": 99
+      }
+    },
+    {
+      "district_label": "NORTH SOMERSET",
+      "recorded_sales_all_types": 306,
+      "property_type_counts": {
+        "F": 49,
+        "D": 89,
+        "S": 95,
+        "T": 73
+      }
+    },
+    {
+      "district_label": "NORTH TYNESIDE",
+      "recorded_sales_all_types": 262,
+      "property_type_counts": {
+        "S": 87,
+        "D": 37,
+        "T": 95,
+        "F": 43
+      }
+    },
+    {
+      "district_label": "NORTH WARWICKSHIRE",
+      "recorded_sales_all_types": 64,
+      "property_type_counts": {
+        "T": 10,
+        "S": 24,
+        "D": 27,
+        "F": 3
+      }
+    },
+    {
+      "district_label": "NORTH WEST LEICESTERSHIRE",
+      "recorded_sales_all_types": 152,
+      "property_type_counts": {
+        "T": 33,
+        "D": 68,
+        "S": 47,
+        "F": 4
+      }
+    },
+    {
+      "district_label": "NORTH YORKSHIRE",
+      "recorded_sales_all_types": 860,
+      "property_type_counts": {
+        "S": 291,
+        "D": 272,
+        "T": 217,
+        "F": 80
+      }
+    },
+    {
+      "district_label": "NORTHUMBERLAND",
+      "recorded_sales_all_types": 467,
+      "property_type_counts": {
+        "D": 156,
+        "S": 138,
+        "T": 135,
+        "F": 38
+      }
+    },
+    {
+      "district_label": "NORWICH",
+      "recorded_sales_all_types": 191,
+      "property_type_counts": {
+        "S": 33,
+        "T": 86,
+        "F": 48,
+        "D": 24
+      }
+    },
+    {
+      "district_label": "NUNEATON AND BEDWORTH",
+      "recorded_sales_all_types": 117,
+      "property_type_counts": {
+        "T": 27,
+        "D": 34,
+        "S": 49,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "OADBY AND WIGSTON",
+      "recorded_sales_all_types": 43,
+      "property_type_counts": {
+        "S": 25,
+        "D": 13,
+        "F": 1,
+        "T": 4
+      }
+    },
+    {
+      "district_label": "OLDHAM",
+      "recorded_sales_all_types": 157,
+      "property_type_counts": {
+        "S": 41,
+        "T": 76,
+        "D": 35,
+        "F": 5
+      }
+    },
+    {
+      "district_label": "OXFORD",
+      "recorded_sales_all_types": 102,
+      "property_type_counts": {
+        "F": 23,
+        "T": 38,
+        "D": 9,
+        "S": 32
+      }
+    },
+    {
+      "district_label": "PEMBROKESHIRE",
+      "recorded_sales_all_types": 129,
+      "property_type_counts": {
+        "D": 56,
+        "T": 31,
+        "S": 35,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "PENDLE",
+      "recorded_sales_all_types": 125,
+      "property_type_counts": {
+        "S": 29,
+        "T": 78,
+        "F": 3,
+        "D": 15
+      }
+    },
+    {
+      "district_label": "PORTSMOUTH",
+      "recorded_sales_all_types": 241,
+      "property_type_counts": {
+        "T": 157,
+        "S": 28,
+        "F": 51,
+        "D": 5
+      }
+    },
+    {
+      "district_label": "POWYS",
+      "recorded_sales_all_types": 115,
+      "property_type_counts": {
+        "T": 25,
+        "S": 34,
+        "D": 54,
+        "F": 2
+      }
+    },
+    {
+      "district_label": "PRESTON",
+      "recorded_sales_all_types": 114,
+      "property_type_counts": {
+        "T": 27,
+        "F": 11,
+        "D": 33,
+        "S": 43
+      }
+    },
+    {
+      "district_label": "READING",
+      "recorded_sales_all_types": 177,
+      "property_type_counts": {
+        "S": 39,
+        "F": 47,
+        "T": 66,
+        "D": 25
+      }
+    },
+    {
+      "district_label": "REDBRIDGE",
+      "recorded_sales_all_types": 136,
+      "property_type_counts": {
+        "F": 42,
+        "S": 26,
+        "T": 61,
+        "D": 7
+      }
+    },
+    {
+      "district_label": "REDCAR AND CLEVELAND",
+      "recorded_sales_all_types": 149,
+      "property_type_counts": {
+        "S": 76,
+        "T": 37,
+        "D": 32,
+        "F": 4
+      }
+    },
+    {
+      "district_label": "REDDITCH",
+      "recorded_sales_all_types": 71,
+      "property_type_counts": {
+        "S": 19,
+        "T": 24,
+        "D": 22,
+        "F": 6
+      }
+    },
+    {
+      "district_label": "REIGATE AND BANSTEAD",
+      "recorded_sales_all_types": 204,
+      "property_type_counts": {
+        "S": 60,
+        "F": 46,
+        "D": 50,
+        "T": 48
+      }
+    },
+    {
+      "district_label": "RHONDDA CYNON TAFF",
+      "recorded_sales_all_types": 251,
+      "property_type_counts": {
+        "S": 58,
+        "T": 147,
+        "D": 37,
+        "F": 9
+      }
+    },
+    {
+      "district_label": "RIBBLE VALLEY",
+      "recorded_sales_all_types": 87,
+      "property_type_counts": {
+        "D": 29,
+        "T": 28,
+        "S": 28,
+        "F": 2
+      }
+    },
+    {
+      "district_label": "RICHMOND UPON THAMES",
+      "recorded_sales_all_types": 225,
+      "property_type_counts": {
+        "F": 94,
+        "T": 87,
+        "S": 29,
+        "D": 15
+      }
+    },
+    {
+      "district_label": "RICHMONDSHIRE",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "ROCHDALE",
+      "recorded_sales_all_types": 181,
+      "property_type_counts": {
+        "S": 61,
+        "T": 80,
+        "D": 32,
+        "F": 8
+      }
+    },
+    {
+      "district_label": "ROCHFORD",
+      "recorded_sales_all_types": 104,
+      "property_type_counts": {
+        "S": 46,
+        "D": 41,
+        "T": 8,
+        "F": 9
+      }
+    },
+    {
+      "district_label": "ROSSENDALE",
+      "recorded_sales_all_types": 84,
+      "property_type_counts": {
+        "S": 22,
+        "T": 45,
+        "F": 4,
+        "D": 13
+      }
+    },
+    {
+      "district_label": "ROTHER",
+      "recorded_sales_all_types": 139,
+      "property_type_counts": {
+        "D": 66,
+        "F": 29,
+        "S": 31,
+        "T": 13
+      }
+    },
+    {
+      "district_label": "ROTHERHAM",
+      "recorded_sales_all_types": 224,
+      "property_type_counts": {
+        "D": 65,
+        "S": 107,
+        "T": 42,
+        "F": 10
+      }
+    },
+    {
+      "district_label": "RUGBY",
+      "recorded_sales_all_types": 125,
+      "property_type_counts": {
+        "T": 27,
+        "S": 43,
+        "D": 45,
+        "F": 10
+      }
+    },
+    {
+      "district_label": "RUNNYMEDE",
+      "recorded_sales_all_types": 84,
+      "property_type_counts": {
+        "S": 32,
+        "F": 19,
+        "T": 21,
+        "D": 12
+      }
+    },
+    {
+      "district_label": "RUSHCLIFFE",
+      "recorded_sales_all_types": 160,
+      "property_type_counts": {
+        "D": 72,
+        "T": 24,
+        "S": 48,
+        "F": 16
+      }
+    },
+    {
+      "district_label": "RUSHMOOR",
+      "recorded_sales_all_types": 87,
+      "property_type_counts": {
+        "D": 11,
+        "T": 21,
+        "F": 24,
+        "S": 31
+      }
+    },
+    {
+      "district_label": "RUTLAND",
+      "recorded_sales_all_types": 51,
+      "property_type_counts": {
+        "T": 7,
+        "D": 38,
+        "S": 5,
+        "F": 1
+      }
+    },
+    {
+      "district_label": "RYEDALE",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "SALFORD",
+      "recorded_sales_all_types": 241,
+      "property_type_counts": {
+        "T": 77,
+        "S": 81,
+        "F": 59,
+        "D": 24
+      }
+    },
+    {
+      "district_label": "SANDWELL",
+      "recorded_sales_all_types": 155,
+      "property_type_counts": {
+        "D": 19,
+        "T": 44,
+        "S": 74,
+        "F": 18
+      }
+    },
+    {
+      "district_label": "SCARBOROUGH",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "SEDGEMOOR",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "SEFTON",
+      "recorded_sales_all_types": 305,
+      "property_type_counts": {
+        "S": 131,
+        "D": 57,
+        "T": 63,
+        "F": 54
+      }
+    },
+    {
+      "district_label": "SELBY",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "SEVENOAKS",
+      "recorded_sales_all_types": 177,
+      "property_type_counts": {
+        "S": 45,
+        "T": 59,
+        "D": 52,
+        "F": 21
+      }
+    },
+    {
+      "district_label": "SHEFFIELD",
+      "recorded_sales_all_types": 394,
+      "property_type_counts": {
+        "S": 135,
+        "T": 138,
+        "D": 57,
+        "F": 64
+      }
+    },
+    {
+      "district_label": "SHROPSHIRE",
+      "recorded_sales_all_types": 416,
+      "property_type_counts": {
+        "T": 85,
+        "S": 138,
+        "D": 168,
+        "F": 25
+      }
+    },
+    {
+      "district_label": "SLOUGH",
+      "recorded_sales_all_types": 63,
+      "property_type_counts": {
+        "S": 14,
+        "T": 26,
+        "F": 18,
+        "D": 5
+      }
+    },
+    {
+      "district_label": "SOLIHULL",
+      "recorded_sales_all_types": 229,
+      "property_type_counts": {
+        "S": 96,
+        "D": 54,
+        "F": 31,
+        "T": 48
+      }
+    },
+    {
+      "district_label": "SOMERSET",
+      "recorded_sales_all_types": 789,
+      "property_type_counts": {
+        "D": 261,
+        "S": 234,
+        "T": 216,
+        "F": 78
+      }
+    },
+    {
+      "district_label": "SOMERSET WEST AND TAUNTON",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "SOUTH CAMBRIDGESHIRE",
+      "recorded_sales_all_types": 164,
+      "property_type_counts": {
+        "S": 44,
+        "T": 31,
+        "D": 78,
+        "F": 11
+      }
+    },
+    {
+      "district_label": "SOUTH DERBYSHIRE",
+      "recorded_sales_all_types": 155,
+      "property_type_counts": {
+        "D": 63,
+        "T": 40,
+        "S": 47,
+        "F": 5
+      }
+    },
+    {
+      "district_label": "SOUTH GLOUCESTERSHIRE",
+      "recorded_sales_all_types": 362,
+      "property_type_counts": {
+        "D": 79,
+        "S": 113,
+        "T": 115,
+        "F": 55
+      }
+    },
+    {
+      "district_label": "SOUTH HAMS",
+      "recorded_sales_all_types": 131,
+      "property_type_counts": {
+        "T": 42,
+        "S": 32,
+        "D": 48,
+        "F": 9
+      }
+    },
+    {
+      "district_label": "SOUTH HOLLAND",
+      "recorded_sales_all_types": 136,
+      "property_type_counts": {
+        "D": 90,
+        "T": 16,
+        "S": 30
+      }
+    },
+    {
+      "district_label": "SOUTH KESTEVEN",
+      "recorded_sales_all_types": 230,
+      "property_type_counts": {
+        "D": 101,
+        "T": 52,
+        "S": 70,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "SOUTH LAKELAND",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "SOUTH NORFOLK",
+      "recorded_sales_all_types": 202,
+      "property_type_counts": {
+        "S": 65,
+        "T": 35,
+        "D": 89,
+        "F": 13
+      }
+    },
+    {
+      "district_label": "SOUTH OXFORDSHIRE",
+      "recorded_sales_all_types": 173,
+      "property_type_counts": {
+        "T": 40,
+        "S": 58,
+        "D": 54,
+        "F": 21
+      }
+    },
+    {
+      "district_label": "SOUTH RIBBLE",
+      "recorded_sales_all_types": 152,
+      "property_type_counts": {
+        "S": 75,
+        "T": 31,
+        "D": 35,
+        "F": 11
+      }
+    },
+    {
+      "district_label": "SOUTH SOMERSET",
+      "recorded_sales_all_types": 0,
+      "property_type_counts": {}
+    },
+    {
+      "district_label": "SOUTH STAFFORDSHIRE",
+      "recorded_sales_all_types": 122,
+      "property_type_counts": {
+        "D": 41,
+        "F": 5,
+        "T": 26,
+        "S": 50
+      }
+    },
+    {
+      "district_label": "SOUTH TYNESIDE",
+      "recorded_sales_all_types": 151,
+      "property_type_counts": {
+        "T": 53,
+        "F": 25,
+        "D": 17,
+        "S": 56
+      }
+    },
+    {
+      "district_label": "SOUTHAMPTON",
+      "recorded_sales_all_types": 253,
+      "property_type_counts": {
+        "F": 75,
+        "S": 69,
+        "D": 40,
+        "T": 69
+      }
+    },
+    {
+      "district_label": "SOUTHEND-ON-SEA",
+      "recorded_sales_all_types": 219,
+      "property_type_counts": {
+        "F": 54,
+        "T": 54,
+        "D": 31,
+        "S": 80
+      }
+    },
+    {
+      "district_label": "SOUTHWARK",
+      "recorded_sales_all_types": 236,
+      "property_type_counts": {
+        "T": 52,
+        "F": 171,
+        "S": 12,
+        "D": 1
+      }
+    },
+    {
+      "district_label": "SPELTHORNE",
+      "recorded_sales_all_types": 105,
+      "property_type_counts": {
+        "S": 38,
+        "T": 18,
+        "F": 30,
+        "D": 19
+      }
+    },
+    {
+      "district_label": "ST ALBANS",
+      "recorded_sales_all_types": 183,
+      "property_type_counts": {
+        "T": 62,
+        "D": 32,
+        "S": 50,
+        "F": 39
+      }
+    },
+    {
+      "district_label": "ST HELENS",
+      "recorded_sales_all_types": 156,
+      "property_type_counts": {
+        "T": 54,
+        "S": 65,
+        "D": 28,
+        "F": 9
+      }
+    },
+    {
+      "district_label": "STAFFORD",
+      "recorded_sales_all_types": 168,
+      "property_type_counts": {
+        "S": 53,
+        "D": 64,
+        "T": 36,
+        "F": 15
+      }
+    },
+    {
+      "district_label": "STAFFORDSHIRE MOORLANDS",
+      "recorded_sales_all_types": 125,
+      "property_type_counts": {
+        "T": 28,
+        "S": 54,
+        "D": 38,
+        "F": 5
+      }
+    },
+    {
+      "district_label": "STEVENAGE",
+      "recorded_sales_all_types": 79,
+      "property_type_counts": {
+        "T": 38,
+        "D": 9,
+        "S": 21,
+        "F": 11
+      }
+    },
+    {
+      "district_label": "STOCKPORT",
+      "recorded_sales_all_types": 378,
+      "property_type_counts": {
+        "S": 166,
+        "F": 34,
+        "T": 99,
+        "D": 79
+      }
+    },
+    {
+      "district_label": "STOCKTON-ON-TEES",
+      "recorded_sales_all_types": 227,
+      "property_type_counts": {
+        "S": 83,
+        "D": 82,
+        "T": 58,
+        "F": 4
+      }
+    },
+    {
+      "district_label": "STOKE-ON-TRENT",
+      "recorded_sales_all_types": 241,
+      "property_type_counts": {
+        "T": 84,
+        "S": 96,
+        "D": 51,
+        "F": 10
+      }
+    },
+    {
+      "district_label": "STRATFORD-ON-AVON",
+      "recorded_sales_all_types": 177,
+      "property_type_counts": {
+        "D": 74,
+        "S": 50,
+        "F": 14,
+        "T": 39
+      }
+    },
+    {
+      "district_label": "STROUD",
+      "recorded_sales_all_types": 161,
+      "property_type_counts": {
+        "D": 56,
+        "T": 41,
+        "S": 53,
+        "F": 11
+      }
+    },
+    {
+      "district_label": "SUNDERLAND",
+      "recorded_sales_all_types": 246,
+      "property_type_counts": {
+        "S": 102,
+        "T": 96,
+        "D": 38,
+        "F": 10
+      }
+    },
+    {
+      "district_label": "SURREY HEATH",
+      "recorded_sales_all_types": 122,
+      "property_type_counts": {
+        "S": 43,
+        "D": 41,
+        "F": 21,
+        "T": 17
+      }
+    },
+    {
+      "district_label": "SUTTON",
+      "recorded_sales_all_types": 197,
+      "property_type_counts": {
+        "F": 74,
+        "T": 64,
+        "D": 15,
+        "S": 44
+      }
+    },
+    {
+      "district_label": "SWALE",
+      "recorded_sales_all_types": 194,
+      "property_type_counts": {
+        "S": 62,
+        "T": 66,
+        "D": 50,
+        "F": 16
+      }
+    },
+    {
+      "district_label": "SWANSEA",
+      "recorded_sales_all_types": 198,
+      "property_type_counts": {
+        "F": 14,
+        "D": 57,
+        "S": 63,
+        "T": 64
+      }
+    },
+    {
+      "district_label": "SWINDON",
+      "recorded_sales_all_types": 245,
+      "property_type_counts": {
+        "S": 75,
+        "T": 96,
+        "F": 35,
+        "D": 39
+      }
+    },
+    {
+      "district_label": "TAMESIDE",
+      "recorded_sales_all_types": 177,
+      "property_type_counts": {
+        "T": 76,
+        "S": 56,
+        "F": 22,
+        "D": 23
+      }
+    },
+    {
+      "district_label": "TAMWORTH",
+      "recorded_sales_all_types": 78,
+      "property_type_counts": {
+        "D": 20,
+        "S": 36,
+        "F": 10,
+        "T": 12
+      }
+    },
+    {
+      "district_label": "TANDRIDGE",
+      "recorded_sales_all_types": 98,
+      "property_type_counts": {
+        "S": 40,
+        "F": 18,
+        "D": 21,
+        "T": 19
+      }
+    },
+    {
+      "district_label": "TEIGNBRIDGE",
+      "recorded_sales_all_types": 189,
+      "property_type_counts": {
+        "T": 59,
+        "F": 21,
+        "S": 42,
+        "D": 67
+      }
+    },
+    {
+      "district_label": "TENDRING",
+      "recorded_sales_all_types": 191,
+      "property_type_counts": {
+        "D": 76,
+        "T": 27,
+        "S": 66,
+        "F": 22
+      }
+    },
+    {
+      "district_label": "TEST VALLEY",
+      "recorded_sales_all_types": 159,
+      "property_type_counts": {
+        "D": 62,
+        "F": 16,
+        "S": 40,
+        "T": 41
+      }
+    },
+    {
+      "district_label": "TEWKESBURY",
+      "recorded_sales_all_types": 131,
+      "property_type_counts": {
+        "D": 62,
+        "S": 39,
+        "T": 23,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "THANET",
+      "recorded_sales_all_types": 174,
+      "property_type_counts": {
+        "S": 41,
+        "T": 55,
+        "F": 36,
+        "D": 42
+      }
+    },
+    {
+      "district_label": "THE VALE OF GLAMORGAN",
+      "recorded_sales_all_types": 195,
+      "property_type_counts": {
+        "F": 22,
+        "S": 54,
+        "T": 65,
+        "D": 54
+      }
+    },
+    {
+      "district_label": "THREE RIVERS",
+      "recorded_sales_all_types": 89,
+      "property_type_counts": {
+        "S": 30,
+        "F": 16,
+        "T": 22,
+        "D": 21
+      }
+    },
+    {
+      "district_label": "THURROCK",
+      "recorded_sales_all_types": 156,
+      "property_type_counts": {
+        "T": 62,
+        "S": 45,
+        "D": 22,
+        "F": 27
+      }
+    },
+    {
+      "district_label": "TONBRIDGE AND MALLING",
+      "recorded_sales_all_types": 164,
+      "property_type_counts": {
+        "T": 57,
+        "D": 37,
+        "S": 47,
+        "F": 23
+      }
+    },
+    {
+      "district_label": "TORBAY",
+      "recorded_sales_all_types": 196,
+      "property_type_counts": {
+        "F": 49,
+        "D": 41,
+        "S": 44,
+        "T": 62
+      }
+    },
+    {
+      "district_label": "TORFAEN",
+      "recorded_sales_all_types": 63,
+      "property_type_counts": {
+        "S": 16,
+        "T": 28,
+        "F": 3,
+        "D": 16
+      }
+    },
+    {
+      "district_label": "TORRIDGE",
+      "recorded_sales_all_types": 84,
+      "property_type_counts": {
+        "S": 17,
+        "F": 8,
+        "D": 33,
+        "T": 26
+      }
+    },
+    {
+      "district_label": "TOWER HAMLETS",
+      "recorded_sales_all_types": 193,
+      "property_type_counts": {
+        "F": 170,
+        "T": 20,
+        "S": 3
+      }
+    },
+    {
+      "district_label": "TRAFFORD",
+      "recorded_sales_all_types": 283,
+      "property_type_counts": {
+        "S": 112,
+        "T": 87,
+        "D": 32,
+        "F": 52
+      }
+    },
+    {
+      "district_label": "TUNBRIDGE WELLS",
+      "recorded_sales_all_types": 145,
+      "property_type_counts": {
+        "T": 29,
+        "S": 59,
+        "D": 26,
+        "F": 31
+      }
+    },
+    {
+      "district_label": "UTTLESFORD",
+      "recorded_sales_all_types": 116,
+      "property_type_counts": {
+        "T": 26,
+        "S": 32,
+        "D": 47,
+        "F": 11
+      }
+    },
+    {
+      "district_label": "VALE OF WHITE HORSE",
+      "recorded_sales_all_types": 146,
+      "property_type_counts": {
+        "S": 42,
+        "D": 50,
+        "F": 25,
+        "T": 29
+      }
+    },
+    {
+      "district_label": "WAKEFIELD",
+      "recorded_sales_all_types": 350,
+      "property_type_counts": {
+        "S": 123,
+        "D": 97,
+        "T": 115,
+        "F": 15
+      }
+    },
+    {
+      "district_label": "WALSALL",
+      "recorded_sales_all_types": 214,
+      "property_type_counts": {
+        "S": 90,
+        "T": 52,
+        "D": 46,
+        "F": 26
+      }
+    },
+    {
+      "district_label": "WALTHAM FOREST",
+      "recorded_sales_all_types": 194,
+      "property_type_counts": {
+        "S": 17,
+        "T": 103,
+        "F": 69,
+        "D": 5
+      }
+    },
+    {
+      "district_label": "WANDSWORTH",
+      "recorded_sales_all_types": 374,
+      "property_type_counts": {
+        "T": 106,
+        "S": 17,
+        "F": 248,
+        "D": 3
+      }
+    },
+    {
+      "district_label": "WARRINGTON",
+      "recorded_sales_all_types": 222,
+      "property_type_counts": {
+        "S": 93,
+        "T": 57,
+        "D": 48,
+        "F": 24
+      }
+    },
+    {
+      "district_label": "WARWICK",
+      "recorded_sales_all_types": 196,
+      "property_type_counts": {
+        "S": 62,
+        "T": 56,
+        "F": 36,
+        "D": 42
+      }
+    },
+    {
+      "district_label": "WATFORD",
+      "recorded_sales_all_types": 83,
+      "property_type_counts": {
+        "F": 31,
+        "T": 29,
+        "D": 7,
+        "S": 16
+      }
+    },
+    {
+      "district_label": "WAVERLEY",
+      "recorded_sales_all_types": 173,
+      "property_type_counts": {
+        "D": 57,
+        "S": 45,
+        "T": 44,
+        "F": 27
+      }
+    },
+    {
+      "district_label": "WEALDEN",
+      "recorded_sales_all_types": 247,
+      "property_type_counts": {
+        "D": 102,
+        "S": 89,
+        "T": 36,
+        "F": 20
+      }
+    },
+    {
+      "district_label": "WELWYN HATFIELD",
+      "recorded_sales_all_types": 99,
+      "property_type_counts": {
+        "S": 24,
+        "T": 42,
+        "F": 18,
+        "D": 15
+      }
+    },
+    {
+      "district_label": "WEST BERKSHIRE",
+      "recorded_sales_all_types": 217,
+      "property_type_counts": {
+        "D": 63,
+        "S": 68,
+        "F": 31,
+        "T": 55
+      }
+    },
+    {
+      "district_label": "WEST DEVON",
+      "recorded_sales_all_types": 58,
+      "property_type_counts": {
+        "F": 4,
+        "S": 16,
+        "D": 21,
+        "T": 17
+      }
+    },
+    {
+      "district_label": "WEST LANCASHIRE",
+      "recorded_sales_all_types": 133,
+      "property_type_counts": {
+        "F": 13,
+        "D": 44,
+        "S": 50,
+        "T": 26
+      }
+    },
+    {
+      "district_label": "WEST LINDSEY",
+      "recorded_sales_all_types": 127,
+      "property_type_counts": {
+        "T": 40,
+        "D": 57,
+        "S": 29,
+        "F": 1
+      }
+    },
+    {
+      "district_label": "WEST NORTHAMPTONSHIRE",
+      "recorded_sales_all_types": 488,
+      "property_type_counts": {
+        "D": 186,
+        "S": 137,
+        "F": 38,
+        "T": 127
+      }
+    },
+    {
+      "district_label": "WEST OXFORDSHIRE",
+      "recorded_sales_all_types": 149,
+      "property_type_counts": {
+        "S": 46,
+        "D": 43,
+        "T": 37,
+        "F": 23
+      }
+    },
+    {
+      "district_label": "WEST SUFFOLK",
+      "recorded_sales_all_types": 233,
+      "property_type_counts": {
+        "D": 89,
+        "S": 57,
+        "T": 76,
+        "F": 11
+      }
+    },
+    {
+      "district_label": "WESTMORLAND AND FURNESS",
+      "recorded_sales_all_types": 314,
+      "property_type_counts": {
+        "F": 27,
+        "T": 114,
+        "D": 80,
+        "S": 93
+      }
+    },
+    {
+      "district_label": "WIGAN",
+      "recorded_sales_all_types": 284,
+      "property_type_counts": {
+        "D": 57,
+        "S": 124,
+        "T": 92,
+        "F": 11
+      }
+    },
+    {
+      "district_label": "WILTSHIRE",
+      "recorded_sales_all_types": 662,
+      "property_type_counts": {
+        "S": 179,
+        "F": 64,
+        "T": 194,
+        "D": 225
+      }
+    },
+    {
+      "district_label": "WINCHESTER",
+      "recorded_sales_all_types": 154,
+      "property_type_counts": {
+        "T": 38,
+        "S": 44,
+        "D": 52,
+        "F": 20
+      }
+    },
+    {
+      "district_label": "WINDSOR AND MAIDENHEAD",
+      "recorded_sales_all_types": 132,
+      "property_type_counts": {
+        "T": 41,
+        "S": 33,
+        "F": 34,
+        "D": 24
+      }
+    },
+    {
+      "district_label": "WIRRAL",
+      "recorded_sales_all_types": 375,
+      "property_type_counts": {
+        "S": 169,
+        "T": 96,
+        "D": 69,
+        "F": 41
+      }
+    },
+    {
+      "district_label": "WOKING",
+      "recorded_sales_all_types": 111,
+      "property_type_counts": {
+        "D": 32,
+        "T": 31,
+        "F": 25,
+        "S": 23
+      }
+    },
+    {
+      "district_label": "WOKINGHAM",
+      "recorded_sales_all_types": 205,
+      "property_type_counts": {
+        "S": 47,
+        "T": 40,
+        "D": 86,
+        "F": 32
+      }
+    },
+    {
+      "district_label": "WOLVERHAMPTON",
+      "recorded_sales_all_types": 134,
+      "property_type_counts": {
+        "S": 56,
+        "D": 38,
+        "T": 33,
+        "F": 7
+      }
+    },
+    {
+      "district_label": "WORCESTER",
+      "recorded_sales_all_types": 109,
+      "property_type_counts": {
+        "D": 23,
+        "F": 16,
+        "S": 38,
+        "T": 32
+      }
+    },
+    {
+      "district_label": "WORTHING",
+      "recorded_sales_all_types": 131,
+      "property_type_counts": {
+        "D": 26,
+        "F": 46,
+        "S": 34,
+        "T": 25
+      }
+    },
+    {
+      "district_label": "WREKIN",
+      "recorded_sales_all_types": 141,
+      "property_type_counts": {
+        "T": 37,
+        "S": 39,
+        "D": 60,
+        "F": 5
+      }
+    },
+    {
+      "district_label": "WREXHAM",
+      "recorded_sales_all_types": 122,
+      "property_type_counts": {
+        "S": 52,
+        "T": 30,
+        "D": 34,
+        "F": 6
+      }
+    },
+    {
+      "district_label": "WYCHAVON",
+      "recorded_sales_all_types": 156,
+      "property_type_counts": {
+        "D": 73,
+        "F": 13,
+        "T": 28,
+        "S": 42
+      }
+    },
+    {
+      "district_label": "WYRE",
+      "recorded_sales_all_types": 137,
+      "property_type_counts": {
+        "D": 40,
+        "T": 28,
+        "S": 59,
+        "F": 10
+      }
+    },
+    {
+      "district_label": "WYRE FOREST",
+      "recorded_sales_all_types": 133,
+      "property_type_counts": {
+        "S": 55,
+        "D": 45,
+        "F": 9,
+        "T": 24
+      }
+    },
+    {
+      "district_label": "YORK",
+      "recorded_sales_all_types": 210,
+      "property_type_counts": {
+        "S": 71,
+        "F": 25,
+        "T": 69,
+        "D": 45
+      }
+    }
+  ]
+}

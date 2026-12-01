@@ -1,0 +1,5 @@
+property_type_code,property_type,positive_all_type_district_labels,explicit_positive_type_count_cells,type_key_absent_among_positive_districts,cells_with_1_to_19_records,share_of_explicit_positive_cells_pct
+D,Detached,317,309,8,54,17.5
+S,Semi-detached,317,314,3,27,8.6
+T,Terraced,317,316,1,36,11.4
+F,Flats/maisonettes,317,312,5,156,50.0
