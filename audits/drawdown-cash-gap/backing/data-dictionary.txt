@@ -1,0 +1,22 @@
+All money fields are whole GBP; months are numbered model periods, not calendar dates.
+
+scenario: lag_0, lag_1 or lag_2, from the declared hypothetical receipt lag.
+receipt_lag_months: integer period offset between the cost period and its assumed debt receipt.
+month: 1 to 12 inclusive for each scenario.
+construction_cost_gbp: GBP150000 in periods1-10; zero thereafter.
+scheduled_draw_gbp: assumed GBP120000 associated with a cost period; received at the end of cost month + lag. Neither entitlement nor available terms.
+cumulative_cost_gbp: sum of model costs through this period's cost event.
+cumulative_draw_gbp: sum of scheduled receipts through this period's receipt event; no loan repayment is modelled.
+cash_gap_before_draw_gbp: cumulative cost less cumulative receipts from prior periods, after this period's cost but before this period's receipt. Starting cash is assumed zero.
+cash_gap_month_end_gbp: cumulative cost less cumulative receipts after this period's receipt.
+sequence: within-month event order1(cost paid) then2(receipt received). At zero amounts the event is still retained.
+event: cost_paid_before_draw or scheduled_draw_received, never an observed event.
+cash_out_gbp/cash_in_gbp: event cash movements; excluded budget items remain outside the ledger.
+cumulative_gap_gbp: cumulative model outflows minus inflows at the event, not an account balance or equity recommendation.
+total_construction_cost_gbp: GBP1500000, common to all scenarios.
+total_drawn_debt_gbp: GBP1200000 after all scheduled draws; still outstanding.
+peak_month_end_gap_gbp: maximum cash_gap_month_end_gbp over the twelve model periods.
+peak_cost_before_draw_gap_gbp: maximum cash_gap_before_draw_gbp over the same periods. It is not a verified daily peak for a real project.
+difference_between_peak_measures_gbp: subtraction of those two maxima, GBP120000 in this fixture; no general one-draw rule.
+residual_gap_after_all_scheduled_draws_gbp: final cumulative model costs less receipts, GBP300000; not profit or total project capital requirement.
+first_month_of_peak_pre_draw: earliest model period reaching that scenario's maximum cost-before-draw gap.

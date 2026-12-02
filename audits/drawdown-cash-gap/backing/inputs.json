@@ -1,0 +1,13 @@
+{
+  "model_id": "CC-DF-2026Q3-A14",
+  "kind": "Invented construction-only illustration, not observed lender or project data",
+  "construction_months": 10,
+  "monthly_cost_gbp": 150000,
+  "assumed_reimbursement_share": "0.80",
+  "receipt_lags_months": [0, 1, 2],
+  "within_month_order": ["construction_cost_paid", "scheduled_draw_received"],
+  "starting_cash_gbp": 0,
+  "sales_receipts_gbp": 0,
+  "loan_repayments_gbp": 0,
+  "excluded": ["land", "interest", "fees", "tax and VAT", "retentions", "cost overruns", "sales proceeds", "principal repayment", "facility conditions and availability"]
+}

@@ -1,0 +1,48 @@
+{
+  "model_id": "CC-DF-2026Q3-A14",
+  "kind": "Invented construction-only illustration, not observed lender or project data",
+  "months_per_scenario": 12,
+  "monthly_rows": 36,
+  "event_rows": 72,
+  "summary_rows": 3,
+  "assumed_monthly_draw_gbp": 120000,
+  "total_cost_gbp": 1500000,
+  "total_drawn_debt_gbp": 1200000,
+  "residual_cost_gap_gbp": 300000,
+  "scenarios": [
+    {
+      "scenario": "lag_0",
+      "receipt_lag_months": 0,
+      "total_construction_cost_gbp": 1500000,
+      "total_drawn_debt_gbp": 1200000,
+      "peak_month_end_gap_gbp": 300000,
+      "peak_cost_before_draw_gap_gbp": 420000,
+      "difference_between_peak_measures_gbp": 120000,
+      "residual_gap_after_all_scheduled_draws_gbp": 300000,
+      "first_month_of_peak_pre_draw": 10
+    },
+    {
+      "scenario": "lag_1",
+      "receipt_lag_months": 1,
+      "total_construction_cost_gbp": 1500000,
+      "total_drawn_debt_gbp": 1200000,
+      "peak_month_end_gap_gbp": 420000,
+      "peak_cost_before_draw_gap_gbp": 540000,
+      "difference_between_peak_measures_gbp": 120000,
+      "residual_gap_after_all_scheduled_draws_gbp": 300000,
+      "first_month_of_peak_pre_draw": 10
+    },
+    {
+      "scenario": "lag_2",
+      "receipt_lag_months": 2,
+      "total_construction_cost_gbp": 1500000,
+      "total_drawn_debt_gbp": 1200000,
+      "peak_month_end_gap_gbp": 540000,
+      "peak_cost_before_draw_gap_gbp": 660000,
+      "difference_between_peak_measures_gbp": 120000,
+      "residual_gap_after_all_scheduled_draws_gbp": 300000,
+      "first_month_of_peak_pre_draw": 10
+    }
+  ],
+  "assertions": "Event recurrence reconciled to independent cumulative closed forms and peak identities; exact whole-GBP arithmetic."
+}

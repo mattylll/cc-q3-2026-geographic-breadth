@@ -1,0 +1,4 @@
+scenario,receipt_lag_months,total_construction_cost_gbp,total_drawn_debt_gbp,peak_month_end_gap_gbp,peak_cost_before_draw_gap_gbp,difference_between_peak_measures_gbp,residual_gap_after_all_scheduled_draws_gbp,first_month_of_peak_pre_draw
+lag_0,0,1500000,1200000,300000,420000,120000,300000,10
+lag_1,1,1500000,1200000,420000,540000,120000,300000,10
+lag_2,2,1500000,1200000,540000,660000,120000,300000,10

@@ -1,0 +1,32 @@
+{
+  "model_id": "CC-DF-2026Q3-A14",
+  "prepared_on": "2026-12-02",
+  "author": "Matt Lenzie",
+  "affiliation": "Construction Capital / Lenzie Consulting Ltd",
+  "provenance": "Original invented illustration, not lender observations, a facility offer or a collected transaction dataset.",
+  "input_file": "inputs.json",
+  "inputs_sha256": "49466d9a53ec59978d0de71e4125d29f08a07af2bbcb135f29f301dba44557b6",
+  "reproduction_file": "reproduce.py",
+  "reproduction_sha256": "7d30bb7d63cbb9eac2a075fd27a453d6c2d0ff1c865c8da3ebbc28e045909d76",
+  "excluded_source_data": "Q3 sold.json and planning exports are referenced for separate context, not used to estimate this model or included in the ZIP.",
+  "existing_q3_edition": "5 October 2026; source commit44ec7821f8bac827de198d09b4cca66725eae055; sold latest transaction28August, noSeptember.",
+  "context_references": [
+    {
+      "url": "https://www.gov.uk/government/publications/homes-england-property-financial-and-development-services-framework-2026-to-2030/lot-3-monitoring-surveyor-initial-report",
+      "scope": "Monitoring-surveyor commissioning scope for England, published10July2026. A specific arrangement, not a general finance rule or a model input. No source text bundled or endorsement claimed."
+    },
+    {
+      "url": "https://www.kaggle.com/datasets/constructioncapital/q3-2026-housing-sales-registration-lag-and-mix",
+      "scope": "Recorded-sales context, not a receipt timing estimator."
+    },
+    {
+      "url": "https://huggingface.co/datasets/constructioncapital/q3-2026-planning-pipeline-definition-sensitivity",
+      "scope": "Planning definition sensitivity, not payment/calendar evidence."
+    }
+  ],
+  "licences": {
+    "original_model_data_and_commentary": "CC BY4.0",
+    "original_code": "MIT",
+    "references": "Rights retained by original publishers; not bundled."
+  }
+}
